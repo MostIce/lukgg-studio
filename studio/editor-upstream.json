@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/ph1-st/ap-mod-launcher",
+  "release": "v0.9.16",
+  "commit": "5f830ee33f87e585ec45595c2c40d85ce3da6235",
+  "releaseArchiveSHA256": "9d589183214c24437cbb6e03f2049b9af4c636cda87cc1f3860a8ddab747e687",
+  "freshInstallHotfixSHA256": "1371da3f7c53aaaca1debbc610c715abd26549fc5552bce4ada796ea1e126f4d",
+  "integration": "MIT editing tools only; independent LUK.GG WPF frontend; restored custom slider and repair source merged with upstream",
+  "sourceBase": "5f830ee33f87e585ec45595c2c40d85ce3da6235",
+  "auditedUpstream": {
+    "release": "v0.9.17",
+    "commit": "97481dca51fc5b0efb71e26f0087b011e56960ab",
+    "date": "2026-11-30",
+    "integrated": "builder bust physics group (1.0); editor shape engine as Studio shape engine 3 (1.4)",
+    "notTaken": "upstream butt balloon, thigh-back fill, thigh/butt split and moved butt frame (Studio keeps its own butt); launcher, updater, English data"
+  }
+}

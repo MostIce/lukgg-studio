@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: LUK.GG mods (translation, camera, Wiki, official launcher)
+    url: https://github.com/luk-gg/azur-promilia-jp-mods/issues
+    about: Problems with the LUK.GG core or the official launcher itself belong in the original project.

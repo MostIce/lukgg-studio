@@ -1,0 +1,44 @@
+# Build output and runtimes (setup.ps1 installs these outside the repository)
+*.exe
+*.dll
+*.pdb
+studio/Components/
+/data/
+studio/data/
+__pycache__/
+*.pyc
+node_modules/
+
+# Never commit game files, game-derived binaries, renders or user work
+*.bytes
+*.bundle
+*.unity3d
+*.blend
+*.blend1
+*.npz
+*.glb
+*.png
+*.jpg
+*.webp
+!studio/assets/**
+workspace/
+edits/
+presets/
+captures/
+
+# Logs, diagnostics and local settings
+*.log
+*.tmp
+diagnostics/
+settings.local.json
+.env
+
+# Credentials and signing keys
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Maintainer-only local tooling
+studio/release/
+.codex/

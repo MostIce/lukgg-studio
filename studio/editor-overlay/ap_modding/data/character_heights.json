@@ -1,0 +1,303 @@
+{
+  "version": 1,
+  "measurement": "Original full neutral mesh vertical span, including outfit and headgear, in client units; not real-world/lore height.",
+  "minimum": {
+    "id": "101008",
+    "name": "Peipei",
+    "skin": "01_cloth_006",
+    "body": "01",
+    "height": 1.1174310696151224,
+    "floor": 8.211016393033788e-05,
+    "folder": "Peipei (101008)"
+  },
+  "maximum": {
+    "id": "101029",
+    "name": "101029",
+    "skin": "07_cloth_018",
+    "body": "07",
+    "height": 2.0586091795557877,
+    "floor": -2.448946179356426e-05,
+    "folder": "101029"
+  },
+  "models": [
+    {
+      "id": "101003",
+      "name": "Han Youyou",
+      "skin": "04_cloth_046",
+      "body": "04",
+      "height": 1.645026017424243,
+      "floor": 5.919814429944381e-05,
+      "folder": "Han Youyou (101003)"
+    },
+    {
+      "id": "101007",
+      "name": "Pengpeng",
+      "skin": "01_cloth_005",
+      "body": "01",
+      "height": 1.1490265357570024,
+      "floor": 0.0002119314594892785,
+      "folder": "Pengpeng (101007)"
+    },
+    {
+      "id": "101008",
+      "name": "Peipei",
+      "skin": "01_cloth_006",
+      "body": "01",
+      "height": 1.1174310696151224,
+      "floor": 8.211016393033788e-05,
+      "folder": "Peipei (101008)"
+    },
+    {
+      "id": "101010",
+      "name": "Tushan Xiaoyu",
+      "skin": "07_cloth_006",
+      "body": "07",
+      "height": 1.8675119196414016,
+      "floor": -0.00044958939542993903,
+      "folder": "Tushan Xiaoyu (101010)"
+    },
+    {
+      "id": "101014",
+      "name": "Lan Xiangzi",
+      "skin": "04_cloth_053",
+      "body": "04",
+      "height": 1.6830309741944802,
+      "floor": -1.515083022241015e-05,
+      "folder": "Lan Xiangzi (101014)"
+    },
+    {
+      "id": "101029",
+      "name": "101029",
+      "skin": "07_cloth_018",
+      "body": "07",
+      "height": 2.0586091795557877,
+      "floor": -2.448946179356426e-05,
+      "folder": "101029"
+    },
+    {
+      "id": "102001",
+      "name": "Lily",
+      "skin": "04_cloth_011",
+      "body": "04",
+      "height": 1.5921969413757324,
+      "floor": 0.0,
+      "folder": "Lily (102001)"
+    },
+    {
+      "id": "103002",
+      "name": "Rubina",
+      "skin": "07_cloth_005",
+      "body": "07",
+      "height": 1.8646512398845516,
+      "floor": 0.0005359282367862761,
+      "folder": "Rubina (103002)"
+    },
+    {
+      "id": "104001",
+      "name": "Minamoto Chiyo",
+      "skin": "06_cloth_001",
+      "body": "06",
+      "height": 1.6865663701319136,
+      "floor": 0.00011525809532031417,
+      "folder": "Minamoto Chiyo (104001)"
+    },
+    {
+      "id": "104001",
+      "name": "Minamoto Chiyo",
+      "skin": "06_cloth_012",
+      "body": "06",
+      "height": 1.718618030557991,
+      "floor": 0.00012684344255831093,
+      "folder": "Minamoto Chiyo (104001)"
+    },
+    {
+      "id": "107001",
+      "name": "Symphoria",
+      "skin": "04_cloth_010",
+      "body": "04",
+      "height": 1.669285001604294,
+      "floor": -0.00011068805906688794,
+      "folder": "Symphoria (107001)"
+    },
+    {
+      "id": "107002",
+      "name": "Metsa",
+      "skin": "05_cloth_014",
+      "body": "05",
+      "height": 1.8976794220507145,
+      "floor": -0.04681858792901039,
+      "folder": "Metsa (107002)"
+    },
+    {
+      "id": "107003",
+      "name": "Abby",
+      "skin": "02_cloth_001",
+      "body": "02",
+      "height": 1.2908535736805788,
+      "floor": 2.4483799279551022e-05,
+      "folder": "Abby (107003)"
+    },
+    {
+      "id": "107003",
+      "name": "Abby",
+      "skin": "02_cloth_004",
+      "body": "02",
+      "height": 1.2904541683383286,
+      "floor": 0.0004238891415297985,
+      "folder": "Abby (107003)"
+    },
+    {
+      "id": "108001",
+      "name": "Terara",
+      "skin": "04_cloth_014",
+      "body": "04",
+      "height": 1.7093505199882202,
+      "floor": -0.00031536183087155223,
+      "folder": "Terara (108001)"
+    },
+    {
+      "id": "108002",
+      "name": "Luruka",
+      "skin": "03_cloth_005",
+      "body": "03",
+      "height": 1.5156447380795726,
+      "floor": 9.661018702900037e-05,
+      "folder": "Luruka (108002)"
+    },
+    {
+      "id": "108003",
+      "name": "Mitty",
+      "skin": "03_cloth_020",
+      "body": "03",
+      "height": 1.4699655771255493,
+      "floor": 0.0,
+      "folder": "Mitty (108003)"
+    },
+    {
+      "id": "108005",
+      "name": "Katal",
+      "skin": "04_cloth_031",
+      "body": "04",
+      "height": 1.6491821309318766,
+      "floor": 0.0005889633903279901,
+      "folder": "Katal (108005)"
+    },
+    {
+      "id": "109001",
+      "name": "Moren",
+      "skin": "04_cloth_038",
+      "body": "04",
+      "height": 1.6686083406384569,
+      "floor": -0.00023475589114241302,
+      "folder": "Moren (109001)"
+    },
+    {
+      "id": "109002",
+      "name": "Shal",
+      "skin": "04_cloth_018",
+      "body": "04",
+      "height": 1.671073620673269,
+      "floor": 0.0002811499871313572,
+      "folder": "Shal (109002)"
+    },
+    {
+      "id": "109002",
+      "name": "Shal",
+      "skin": "04_cloth_090",
+      "body": "04",
+      "height": 1.7762047463620547,
+      "floor": -0.00022975742467679083,
+      "folder": "Shal (109002)"
+    },
+    {
+      "id": "111001",
+      "name": "Faridah",
+      "skin": "05_cloth_012",
+      "body": "05",
+      "height": 1.8315212050511036,
+      "floor": 0.00021059121354483068,
+      "folder": "Faridah (111001)"
+    },
+    {
+      "id": "112001",
+      "name": "Cathbelle",
+      "skin": "07_cloth_000",
+      "body": "07",
+      "height": 1.7940504562616348,
+      "floor": -1.1682510514532396e-09,
+      "folder": "Cathbelle (112001)"
+    },
+    {
+      "id": "112002",
+      "name": "Anais",
+      "skin": "05_cloth_016",
+      "body": "05",
+      "height": 1.8237263002395605,
+      "floor": -3.8146947822781385e-09,
+      "folder": "Anais (112002)"
+    },
+    {
+      "id": "198004",
+      "name": "Minamoto Chiyo (alt)",
+      "skin": "06_cloth_001",
+      "body": "06",
+      "height": 1.6865663701319136,
+      "floor": 0.00011525809532031417,
+      "folder": "Minamoto Chiyo (alt) (198004)"
+    },
+    {
+      "id": "199001",
+      "name": "Player (female)",
+      "skin": "06_cloth_004",
+      "body": "06",
+      "height": 1.7088855281472206,
+      "floor": 7.440894842147827e-05,
+      "folder": "Player (female) (199001)"
+    },
+    {
+      "id": "199001",
+      "name": "Player (female)",
+      "skin": "06_cloth_005",
+      "body": "06",
+      "height": 1.7093784667958971,
+      "floor": -0.00041852970025502145,
+      "folder": "Player (female) (199001)"
+    },
+    {
+      "id": "199002",
+      "name": "Player (male)",
+      "skin": "15_cloth_002",
+      "body": "15",
+      "height": 1.7735870165051892,
+      "floor": -0.0006774944486096501,
+      "folder": "Player (male) (199002)"
+    },
+    {
+      "id": "199002",
+      "name": "Player (male)",
+      "skin": "15_cloth_003",
+      "body": "15",
+      "height": 1.7732051803031936,
+      "floor": -0.00029565824661403894,
+      "folder": "Player (male) (199002)"
+    },
+    {
+      "id": "199003",
+      "name": "Nono",
+      "skin": "01_cloth_016",
+      "body": "01",
+      "height": 1.2799581360886805,
+      "floor": 0.0006685185362584889,
+      "folder": "Nono (199003)"
+    },
+    {
+      "id": "199008",
+      "name": "Maple",
+      "skin": "04_cloth_052",
+      "body": "04",
+      "height": 1.6844648133963345,
+      "floor": -1.1175870229251927e-09,
+      "folder": "Maple (199008)"
+    }
+  ]
+}

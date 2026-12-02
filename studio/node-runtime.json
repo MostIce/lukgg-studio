@@ -1,0 +1,8 @@
+{
+  "version": "v24.22.3",
+  "url": "https://nodejs.org/dist/v24.22.3/node-v24.22.3-win-x64.zip",
+  "archiveSHA256": "e612af99f626ab415ea225af6bce5c971feb448cb5cae250bb1c3fa50c5f7d9f",
+  "exeSHA256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+  "signer": "CN=OpenJS Foundation, O=OpenJS Foundation, L=San Francisco, S=California, C=US",
+  "signature": "Valid"
+}
